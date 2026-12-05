@@ -1,0 +1,182 @@
+{
+  "name": "dj_20261021T180543008_000038",
+  "store_file_sha256": {
+    "database": "510bd65d2b1f005655d3ec0394ffa723d3f6f466018b52f03a9a910d1fa891e6",
+    "wal": "9a9bee5d699ab04e6991eca8f8dd05c47a4b633e3b38fe289a9ebb2a83ab306c"
+  },
+  "source_file_sha256": {
+    "stock": {
+      "spiral_helpers.py": "96bbc15060f6bdb141b69bf6e82bfc40b6c28a9877e68442bf470e80a994e9da"
+    },
+    "candidate": {
+      "spiral_helpers.py": "9af45c97c2b189ce2a5aa07e913d56e5fa5dbaaefe000c61640bb2bcc963e8c4",
+      "fiber_trace_geometry.py": "b08b47b0c4206f95aa68aa5fe4cf7fc14b919abb44179ef5871d88ff5535435f"
+    }
+  },
+  "revision_records": {
+    "28": {
+      "uuid": "3d7a6a07d9044ac595100d9344a7e719",
+      "object_uuid": "0c8e6704f53847dd9289b27d3f0ebf11",
+      "parent_uuid": "3d1f5d7a403d4a9d9c23237cc512aeb5",
+      "version": 28,
+      "author": "dj",
+      "created_at": "2026-12-02T20:56:29Z",
+      "commit_sequence": 5549,
+      "content_hash_recorded": "f8d3becbee820860a0eff95d9e45333000038a751cfbd35bb8ac353ec5fab092",
+      "array_shapes": {
+        "control_point_ids": [
+          18
+        ],
+        "control_points": [
+          18,
+          3
+        ],
+        "line_points": [
+          2533,
+          3
+        ]
+      },
+      "array_chunk_hashes": {
+        "control_point_ids": [
+          "1a053915ce24353819db69c0fa512c517dadfaccf3bf5c75820808c16689fc9e"
+        ],
+        "control_points": [
+          "a6f1d2e993af3dd92c6997e34195e0962849be128c9cf0c4257eac2cbf15baa5"
+        ],
+        "line_points": [
+          "ec15409a2922dfa356dc842fc0afb5e3dd2c07a60187c28d19503551bd471e17"
+        ]
+      }
+    },
+    "29": {
+      "uuid": "0d6b8c506eeb4c92a328bfdb421a0d1d",
+      "object_uuid": "0c8e6704f53847dd9289b27d3f0ebf11",
+      "parent_uuid": "905b484673994edb8f16ce1e572e782b",
+      "version": 29,
+      "author": "dj",
+      "created_at": "2026-12-02T20:56:30Z",
+      "commit_sequence": 5550,
+      "content_hash_recorded": "6c6a6b6384ac22e6c701aeeefc2c25a32f4327bf509c2fb95e275d73abf593f2",
+      "array_shapes": {
+        "control_point_ids": [
+          18
+        ],
+        "control_points": [
+          18,
+          3
+        ],
+        "line_points": [
+          2958,
+          3
+        ]
+      },
+      "array_chunk_hashes": {
+        "control_point_ids": [
+          "1a053915ce24353819db69c0fa512c517dadfaccf3bf5c75820808c16689fc9e"
+        ],
+        "control_points": [
+          "a6f1d2e993af3dd92c6997e34195e0962849be128c9cf0c4257eac2cbf15baa5"
+        ],
+        "line_points": [
+          "0c154c7ad573b137decca7a481bd8aa6e13a15d699d811a563cb85080ae1ee08"
+        ]
+      }
+    }
+  },
+  "intermediate_revision": {
+    "uuid": "905b484673994edb8f16ce1e572e782b",
+    "object_uuid": "0c8e6704f53847dd9289b27d3f0ebf11",
+    "parent_uuid": "3d7a6a07d9044ac595100d9344a7e719",
+    "version": 29,
+    "author": "dj",
+    "created_at": "2026-12-02T20:56:30Z",
+    "commit_sequence": 5550,
+    "content_hash_recorded": "83f6a64c4e96e247cb155bc84dbeb31403b9b2e717f52d54cc237711a555d271",
+    "array_shapes": {
+      "control_point_ids": [
+        18
+      ],
+      "control_points": [
+        18,
+        3
+      ],
+      "line_points": [
+        2533,
+        3
+      ]
+    },
+    "array_chunk_hashes": {
+      "control_point_ids": [
+        "1a053915ce24353819db69c0fa512c517dadfaccf3bf5c75820808c16689fc9e"
+      ],
+      "control_points": [
+        "a6f1d2e993af3dd92c6997e34195e0962849be128c9cf0c4257eac2cbf15baa5"
+      ],
+      "line_points": [
+        "ec15409a2922dfa356dc842fc0afb5e3dd2c07a60187c28d19503551bd471e17"
+      ]
+    }
+  },
+  "mapped": {
+    "28": {
+      "controls": 18,
+      "vertices": 2533,
+      "control_xyz_float32_sha256": "3abd27449d65521b5b92a9770f6d340a566fc2ba51eae75b2858763c522e8504",
+      "line_xyz_float32_sha256": "423f0490ae275ccbf30f2b556cf3794a53167a250b49e39087bb06c955070f21",
+      "span_offset": 250,
+      "span_vertices": 2275,
+      "control_line_indices": [
+        250,
+        462,
+        719,
+        1114,
+        1153,
+        1201,
+        1259,
+        1344,
+        1448,
+        1511,
+        1583,
+        1718,
+        1892,
+        2046,
+        2154,
+        2303,
+        2463,
+        2524
+      ],
+      "trimmed_xyz_sha256": "05b81a344726c8a9a4738f4181aa731b672254f8f44956cde937efba104ee225"
+    },
+    "29": {
+      "controls": 18,
+      "vertices": 2958,
+      "control_xyz_float32_sha256": "3abd27449d65521b5b92a9770f6d340a566fc2ba51eae75b2858763c522e8504",
+      "line_xyz_float32_sha256": "5afcbbf89f55b55d5f6055a01716eff75db172915fdde2a2e525066c87de6258",
+      "span_offset": 250,
+      "span_vertices": 2458,
+      "control_line_indices": [
+        250,
+        462,
+        719,
+        1114,
+        1153,
+        1201,
+        1259,
+        1344,
+        1448,
+        1511,
+        1583,
+        1718,
+        1892,
+        2046,
+        2154,
+        2303,
+        2463,
+        2707
+      ],
+      "trimmed_xyz_sha256": "9be9dc126ae133a3fb4e419775c7f12f00daef1ba44af9e960390de2b3ec9ee8"
+    }
+  },
+  "stock_candidate_identical": true,
+  "scope": "Two consecutive published object versions with complete geometry revision chain; fitter control span only. No link suggestion or full fit run."
+}

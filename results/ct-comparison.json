@@ -1,0 +1,121 @@
+{
+  "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr/",
+  "crop_xyz": [
+    6592,
+    6577,
+    21751
+  ],
+  "width_px": 160,
+  "ct_raw_sha256": "089e41dddcedc601b3888dd573c3eb47cc4917dd79103587e472ab00e2fb0af3",
+  "contrast_u8": [
+    18,
+    191
+  ],
+  "chunk_validation": [
+    {
+      "key": "0/169/51/51",
+      "byte_range": [
+        1949696,
+        1966079
+      ],
+      "sha256": "6079ea5fd364976629f8056d06b1a2e0dfd5745d29a542b435d1961628feed02"
+    },
+    {
+      "key": "0/169/51/52",
+      "byte_range": [
+        1949696,
+        1966079
+      ],
+      "sha256": "091ae515bcc6043f6b85e6ab3b4a0755196078ea518acf512f3540ec506c8528"
+    },
+    {
+      "key": "0/169/52/51",
+      "byte_range": [
+        1949696,
+        1966079
+      ],
+      "sha256": "d38da33d9f78894824c085addc79dd63a03c2d412a81f02328039f78191f0a5b"
+    },
+    {
+      "key": "0/169/52/52",
+      "byte_range": [
+        1949696,
+        1966079
+      ],
+      "sha256": "e6107a0e7247ad834228ab00b99599842a063178150d80631efe1e7c56bad999"
+    }
+  ],
+  "endpoints": {
+    "stock": {
+      "horizontal": {
+        "file": "lt_20261020T060604707_000091.json",
+        "vertex": 2765,
+        "xyz": [
+          6681.962429303287,
+          6668.893742777234,
+          21750.816210839574
+        ],
+        "volume": {
+          "scale_factor": 1,
+          "volume_uuid": "20251211183505"
+        }
+      },
+      "vertical": {
+        "file": "kb_20261019T182355177_000101.json",
+        "vertex": 3291,
+        "xyz": [
+          6661.751347755688,
+          6646.156608906453,
+          21751.67821424078
+        ],
+        "volume": {
+          "scale_factor": 1,
+          "volume_uuid": "20251211183505"
+        }
+      }
+    },
+    "candidate": {
+      "horizontal": {
+        "file": "lt_20261020T060604707_000091.json",
+        "vertex": 2765,
+        "xyz": [
+          6681.962429303287,
+          6668.893742777234,
+          21750.816210839574
+        ],
+        "volume": {
+          "scale_factor": 1,
+          "volume_uuid": "20251211183505"
+        }
+      },
+      "vertical": {
+        "file": "kb_20261019T182355177_000101.json",
+        "vertex": 3291,
+        "xyz": [
+          6661.751347755688,
+          6646.156608906453,
+          21751.67821424078
+        ],
+        "volume": {
+          "scale_factor": 1,
+          "volume_uuid": "20251211183505"
+        }
+      }
+    }
+  },
+  "identical_applied_files": {
+    "fibers": 255,
+    "backup": 20
+  },
+  "medians": {
+    "stock": {
+      "seconds": 8.8491441999995,
+      "peak_bytes": 543461376.0
+    },
+    "candidate": {
+      "seconds": 4.880465000001095,
+      "peak_bytes": 328075264.0
+    }
+  },
+  "matched_overlay_pixels": 145924
+}

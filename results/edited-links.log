@@ -1,0 +1,29 @@
+loaded 253 fibers: 139 horizontal (50 with >= 1 revolution), 111 vertical, 3 untagged
+exact-geometry duplicate copies excluded from linking: 0
+bracketed vertical-horizontal pairs: 15
+  already linked (skipped): 11
+  inside a gap span (skipped): 1
+planned new links: 3 (3 verticals, 3 horizontals)
+  lt_20261015T071645041_000052.json [line 3907] -> dj_20261026T193623205_000069.json [line 310] rev -1, z=26841, gap=42.1, behind by 40.5, in front of outer by 191.0
+  lt_20261019T054615141_000076.json [line 857] -> lt_20261019T073444282_000080.json [line 632] rev -1, z=6999, gap=51.1, behind by 76.0, in front of outer by 67.6
+  lt_20261019T104808662_000087.json [line 1466] -> dj_20261019T171637323_000021.json [line 2092] rev -5, z=17554, gap=16.7, behind by 54.5, in front of outer by 197.0
+files to modify: 17
+  dj_20260810T113807458_000001.json: control points 34 -> 34, branches 8 -> 8
+  dj_20261019T162826995_000017.json: control points 122 -> 122, branches 2 -> 2
+  dj_20261019T171637323_000021.json: control points 80 -> 81, branches 4 -> 5
+  dj_20261019T171637323_000022.json: control points 42 -> 42, branches 2 -> 2
+  dj_20261026T193623205_000069.json: control points 10 -> 11, branches 0 -> 1
+  lt_20261015T071645041_000052.json: control points 12 -> 13, branches 2 -> 3
+  lt_20261015T091715075_000058.json: control points 47 -> 47, branches 1 -> 1
+  lt_20261019T054115492_000075.json: control points 6 -> 6, branches 2 -> 2
+  lt_20261019T054615141_000076.json: control points 7 -> 8, branches 2 -> 3
+  lt_20261019T071250251_000078.json: control points 3 -> 3, branches 1 -> 1
+  lt_20261019T072249003_000079.json: control points 11 -> 11, branches 3 -> 3
+  lt_20261019T073444282_000080.json: control points 21 -> 22, branches 5 -> 6
+  lt_20261019T074716909_000081.json: control points 14 -> 14, branches 1 -> 1
+  lt_20261019T081241917_000082.json: control points 19 -> 19, branches 3 -> 3
+  lt_20261019T090313830_000084.json: control points 7 -> 7, branches 1 -> 1
+  lt_20261019T091818346_000085.json: control points 5 -> 5, branches 1 -> 1
+  lt_20261019T104808662_000087.json: control points 7 -> 8, branches 1 -> 2
+report written to links.json
+dry run: nothing written (pass --apply to write)

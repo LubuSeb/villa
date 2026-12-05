@@ -1,0 +1,21 @@
+{
+  "environment": {
+    "packages": {
+      "click": "8.5.1",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1"
+    },
+    "python": "3.14.6",
+    "torch_present": false
+  },
+  "upstream_exit": 1,
+  "upstream_error": "ModuleNotFoundError: No module named 'torch'",
+  "patched_dry_exit": 0,
+  "patched_apply_exit": 0,
+  "normal_environment_report_matches": true,
+  "matched_annotations": 255,
+  "matched_backups": 20,
+  "links": 4,
+  "verification_problems": [],
+  "scope": "Standalone bracketing command only. The spiral fitter and regular integrated environment still use PyTorch."
+}

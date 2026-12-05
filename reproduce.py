@@ -52,6 +52,7 @@ def main():
     parser.add_argument("--axis", type=Path, help="Existing frozen PHerc. 332 axis")
     parser.add_argument("--pherc139", type=Path, help="Optional frozen 60-file PHerc. 139 folder")
     parser.add_argument("--db", type=Path, help="Optional frozen PHerc. 332 database next to its WAL")
+    parser.add_argument("--edit-and-rerun", action="store_true", help="Repeat the complete CLI after a controlled gap-tag edit on a separate input copy")
     args = parser.parse_args()
     if bool(args.annotations) != bool(args.axis):
         parser.error("--annotations and --axis go together")
@@ -71,6 +72,9 @@ def main():
         ann, axis = work / "inputs/fibers", work / "inputs/axis.json"
     checked(py, "-B", REPLAY / "replay_fibers.py", "--stock", stock, "--candidate", patched,
             "--data", ann, "--axis", axis, "--manifest", REPLAY / "inputs-0332.json", "--output", work / "cli")
+    if args.edit_and_rerun:
+        checked(py, "-B", REPLAY / "edit_and_rerun.py", "--sources", work / "sources",
+                "--annotations", ann, "--axis", axis, "--output", work / "edited")
     if args.pherc139:
         manifest = json.loads((REPLAY / "inputs-0139.json").read_bytes())
         expected = {r["name"]:r["sha256"] for r in manifest["rows"]}
