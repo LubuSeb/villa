@@ -27,6 +27,8 @@ On a copy of the complete PHerc. 332 collection, the replay added the existing `
 | Median time from launching the command to the completed report | 9.67 s | 5.23 s |
 | Median peak Python worker memory | 519 MiB | 313 MiB |
 
+![Measured runtimes and suggested link counts before and after the annotation edit](results/controlled-edit.png)
+
 This is a controlled file edit using Villa's existing gap filter. The published trace and original input files were preserved. The timings cover the command line. The CT overlay below identifies the endpoints of the affected proposal on the original input. It uses the two independently written annotation copies, a single native X–Y slice and identical contrast. [Edited report](results/edited-links.log) · [Measurements and equality checks](results/edit-results.json) · [Overlay coordinates and CT chunk hashes](results/ct-comparison.json)
 
 ![The two original proposed endpoints on the same PHerc. 332 CT slice, before and after the patch](results/pherc0332-before-after.png)
@@ -70,6 +72,7 @@ After a normal replay, verify the clean-environment result using a separate Pyth
 python replay/lean_cli.py --python LEAN_PYTHON --completed run-pherc0332 --axis AXIS.json --output lean-check
 python replay/history.py --db run-pherc0332/object-store/objects-hosted-v22.vcobj --stock run-pherc0332/sources/stock/spiral-fitting --candidate run-pherc0332/sources/fiber/spiral-fitting --output history.json
 python replay/ct_example.py --cli run-pherc0332/cli --db run-pherc0332/object-store/objects-hosted-v22.vcobj --out ct-example
+python replay/plot_edit_comparison.py --before results/cli.json --after results/edit-results.json --output controlled-edit.png
 ```
 
 The source code and patch follow [Villa’s MIT license](LICENSE). Original scroll annotations and CT data remain available from the Vesuvius Challenge. [PHerc. 332 CT volume metadata](https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0332/volumes/20251211183505-2.399um-0.2m-78keV-masked.zarr/.zattrs)
