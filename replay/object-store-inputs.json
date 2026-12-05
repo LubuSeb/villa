@@ -1,0 +1,17 @@
+{
+  "base": "https://dl.ash2txt.org/other/annotators/fibers_db/PHerc0332/",
+  "files": {
+    "objects-hosted-v22.vcobj": {
+      "etag": "\"6b108606-25673000\"",
+      "last_modified": "Wed, 02 Dec 2026 20:56:38 GMT",
+      "content_length": "627519488",
+      "sha256": "510bd65d2b1f005655d3ec0394ffa723d3f6f466018b52f03a9a910d1fa891e6"
+    },
+    "objects-hosted-v22.vcobj-wal": {
+      "etag": "\"6b1085fe-53dd30\"",
+      "last_modified": "Wed, 02 Dec 2026 20:56:30 GMT",
+      "content_length": "5496112",
+      "sha256": "9a9bee5d699ab04e6991eca8f8dd05c47a4b633e3b38fe289a9ebb2a83ab306c"
+    }
+  }
+}

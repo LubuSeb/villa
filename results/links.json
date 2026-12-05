@@ -1,0 +1,141 @@
+{
+  "fibers_dir": "PHerc0332/annotations",
+  "parameters": {
+    "coordinate_scale": 1.0,
+    "theta_bin": 0.005,
+    "z_tolerance": 15.0,
+    "min_gap": 8.0,
+    "max_gap": 60.0,
+    "margin": 0.0,
+    "pending": false
+  },
+  "links": [
+    {
+      "vertical": "kb_20261019T182355177_000101.json",
+      "horizontal": "lt_20261020T060604707_000091.json",
+      "vertical_line_index": 3291,
+      "horizontal_line_index": 2765,
+      "revolution": -2,
+      "gap": 10.002262999277491,
+      "behind_by": 30.715946908560227,
+      "in_front_of_outer_by": 56.762415145879686,
+      "z": 21751.67821424078
+    },
+    {
+      "vertical": "lt_20261015T071645041_000052.json",
+      "horizontal": "dj_20261026T193623205_000069.json",
+      "vertical_line_index": 3907,
+      "horizontal_line_index": 310,
+      "revolution": -1,
+      "gap": 42.13733229886748,
+      "behind_by": 40.54879688694564,
+      "in_front_of_outer_by": 191.01663879552825,
+      "z": 26840.57494910732
+    },
+    {
+      "vertical": "lt_20261019T054615141_000076.json",
+      "horizontal": "lt_20261019T073444282_000080.json",
+      "vertical_line_index": 857,
+      "horizontal_line_index": 632,
+      "revolution": -1,
+      "gap": 51.13563878007233,
+      "behind_by": 76.02546476462737,
+      "in_front_of_outer_by": 67.58179984676696,
+      "z": 6999.158677166224
+    },
+    {
+      "vertical": "lt_20261019T104808662_000087.json",
+      "horizontal": "dj_20261019T171637323_000021.json",
+      "vertical_line_index": 1466,
+      "horizontal_line_index": 2092,
+      "revolution": -5,
+      "gap": 16.680310081898256,
+      "behind_by": 54.545455794669806,
+      "in_front_of_outer_by": 196.9827241156487,
+      "z": 17554.491523310757
+    }
+  ],
+  "files": {
+    "kb_20261019T182355177_000101.json": {
+      "control_points": 10,
+      "branches": 2
+    },
+    "lt_20261020T060604707_000091.json": {
+      "control_points": 21,
+      "branches": 2
+    },
+    "lt_20261015T071645041_000052.json": {
+      "control_points": 13,
+      "branches": 3
+    },
+    "dj_20261026T193623205_000069.json": {
+      "control_points": 11,
+      "branches": 1
+    },
+    "lt_20261019T054615141_000076.json": {
+      "control_points": 8,
+      "branches": 3
+    },
+    "lt_20261019T073444282_000080.json": {
+      "control_points": 22,
+      "branches": 6
+    },
+    "lt_20261019T104808662_000087.json": {
+      "control_points": 8,
+      "branches": 2
+    },
+    "dj_20261019T171637323_000021.json": {
+      "control_points": 81,
+      "branches": 5
+    },
+    "dj_20260810T113807458_000001.json": {
+      "control_points": 34,
+      "branches": 8
+    },
+    "dj_20261019T162826995_000017.json": {
+      "control_points": 122,
+      "branches": 2
+    },
+    "dj_20261019T171637323_000022.json": {
+      "control_points": 42,
+      "branches": 2
+    },
+    "lt_20261015T074932873_000054.json": {
+      "control_points": 17,
+      "branches": 3
+    },
+    "lt_20261015T091715075_000058.json": {
+      "control_points": 47,
+      "branches": 1
+    },
+    "lt_20261019T054115492_000075.json": {
+      "control_points": 6,
+      "branches": 2
+    },
+    "lt_20261019T071250251_000078.json": {
+      "control_points": 3,
+      "branches": 1
+    },
+    "lt_20261019T072249003_000079.json": {
+      "control_points": 11,
+      "branches": 3
+    },
+    "lt_20261019T074716909_000081.json": {
+      "control_points": 14,
+      "branches": 1
+    },
+    "lt_20261019T081241917_000082.json": {
+      "control_points": 19,
+      "branches": 3
+    },
+    "lt_20261019T090313830_000084.json": {
+      "control_points": 7,
+      "branches": 1
+    },
+    "lt_20261019T091818346_000085.json": {
+      "control_points": 5,
+      "branches": 1
+    }
+  },
+  "problems": []
+}

@@ -1,0 +1,546 @@
+{
+  "source": "https://dl.ash2txt.org/other/annotators/0139_fibers/",
+  "count_available": 620,
+  "rows": [
+    {
+      "order_by_filesize": 231,
+      "n_lines": 2081,
+      "n_controls": 15,
+      "bytes": 207316,
+      "name": "lt_20261007T084234689_000335.json",
+      "sha256": "1d44a1d455c66a3db7e078e9af32183be058a63d68cd88948629bc8b76e2089f",
+      "peak_matrix_mib": 0.95
+    },
+    {
+      "order_by_filesize": 42,
+      "n_lines": 681,
+      "n_controls": 5,
+      "bytes": 66999,
+      "name": "lt_20260917T112105642_000146.json",
+      "sha256": "5b4b387e97fbad7a015ab988197276ec4b548dfd3e0a803db61766009d1485b9",
+      "peak_matrix_mib": 0.1
+    },
+    {
+      "order_by_filesize": 117,
+      "n_lines": 1221,
+      "n_controls": 9,
+      "bytes": 122116,
+      "name": "lt_20260924T060158780_000175.json",
+      "sha256": "8d05952a7af6ba64c6d3fa5f544d06d3830e1daaf63660bdf1e2b69e6dc2fc78",
+      "peak_matrix_mib": 0.34
+    },
+    {
+      "order_by_filesize": 387,
+      "n_lines": 4024,
+      "n_controls": 17,
+      "bytes": 375753,
+      "name": "kb_20260827T190132947_000015.json",
+      "sha256": "56fef2032cc7284e6f46d7fa039f410e4ce07565498df798fc8cf8bc65b16cb5",
+      "peak_matrix_mib": 2.09
+    },
+    {
+      "order_by_filesize": 303,
+      "n_lines": 2429,
+      "n_controls": 33,
+      "bytes": 272030,
+      "name": "dj_20260930T144616703_000046.json",
+      "sha256": "d88b70afcb67b97362bf02add2e8c32f187a5ac1680ca857b5cf49c57acaec5c",
+      "peak_matrix_mib": 2.45
+    },
+    {
+      "order_by_filesize": 582,
+      "n_lines": 10417,
+      "n_controls": 42,
+      "bytes": 993879,
+      "name": "lt_20260925T093307691_000188.json",
+      "sha256": "3cc5981a3d2d4c3ac27940e7a86bed60c2bff11e8e87c20231fcd5e5acdba42e",
+      "peak_matrix_mib": 13.35
+    },
+    {
+      "order_by_filesize": 483,
+      "n_lines": 6419,
+      "n_controls": 13,
+      "bytes": 596164,
+      "name": "dj_20260929T110914286_000028.json",
+      "sha256": "097d84fd0ff1f8f4c38d39d6e7b1fba0bfd88dcb9ddc471690a4dadd03188638",
+      "peak_matrix_mib": 2.55
+    },
+    {
+      "order_by_filesize": 25,
+      "n_lines": 532,
+      "n_controls": 5,
+      "bytes": 57145,
+      "name": "lt_20260916T050545477_000134.json",
+      "sha256": "ebc80e6546109e3b4a05d8f6240a07e441662973599b7f85f3bf732f5ee16d8f",
+      "peak_matrix_mib": 0.08
+    },
+    {
+      "order_by_filesize": 248,
+      "n_lines": 2270,
+      "n_controls": 12,
+      "bytes": 218119,
+      "name": "lt_20261001T085144486_000255.json",
+      "sha256": "0e71121be4e0eaa5a2890bc08c191544236f09f341cce127b552315aab6dade0",
+      "peak_matrix_mib": 0.83
+    },
+    {
+      "order_by_filesize": 354,
+      "n_lines": 3043,
+      "n_controls": 41,
+      "bytes": 327340,
+      "name": "dj_20260929T134200594_000029.json",
+      "sha256": "db1a072a9f68b6e4832aed5f5661713ecbec6205c25702c3bd1811ea73318db5",
+      "peak_matrix_mib": 3.81
+    },
+    {
+      "order_by_filesize": 389,
+      "n_lines": 3849,
+      "n_controls": 23,
+      "bytes": 379220,
+      "name": "lt_20260918T062834361_000153.json",
+      "sha256": "79bc98a0c8f19182a71b46b5d59afa880dd79c09a0ac9d540d21465f54e0e6f3",
+      "peak_matrix_mib": 2.7
+    },
+    {
+      "order_by_filesize": 152,
+      "n_lines": 1424,
+      "n_controls": 13,
+      "bytes": 146228,
+      "name": "lt_20261007T060138601_000320.json",
+      "sha256": "852ba46a8de0018a39e525f6f3f466846bc90dcf851bdb5d50123b17dce7d80c",
+      "peak_matrix_mib": 0.56
+    },
+    {
+      "order_by_filesize": 618,
+      "n_lines": 10323,
+      "n_controls": 180,
+      "bytes": 1215021,
+      "name": "lt_20260921T084525702_000168.json",
+      "sha256": "dca0f1039ca18ce5055fa34a4f2b00bd9524d87551c7cef9ea6138910231571b",
+      "peak_matrix_mib": 56.71
+    },
+    {
+      "order_by_filesize": 179,
+      "n_lines": 1548,
+      "n_controls": 10,
+      "bytes": 162381,
+      "name": "kb_20260916T164644540_000140.json",
+      "sha256": "d03f4f9156eb3f9842938125fff787c7a32cbeb947a75b577cce838f0f891ce9",
+      "peak_matrix_mib": 0.47
+    },
+    {
+      "order_by_filesize": 260,
+      "n_lines": 2408,
+      "n_controls": 12,
+      "bytes": 229856,
+      "name": "lt_20261007T050457335_000319.json",
+      "sha256": "99bda5c246fe288598366941febd517bae1e3a79fbf37b65da3f1439c7d45fc0",
+      "peak_matrix_mib": 0.88
+    },
+    {
+      "order_by_filesize": 508,
+      "n_lines": 4788,
+      "n_controls": 158,
+      "bytes": 687043,
+      "name": "dj_20260930T103738708_000041.json",
+      "sha256": "c8ee0613889ab5ea5523715e8249ea672d60b84aa8c7f0900862e237c0a38f00",
+      "peak_matrix_mib": 23.09
+    },
+    {
+      "order_by_filesize": 558,
+      "n_lines": 8823,
+      "n_controls": 72,
+      "bytes": 902893,
+      "name": "lt_20260907T081425781_000071.json",
+      "sha256": "cf62f6ab8faf0dcbe05dc364ed5976fb49cd60cbdec01d87283bdba1c7f2196a",
+      "peak_matrix_mib": 19.39
+    },
+    {
+      "order_by_filesize": 316,
+      "n_lines": 2841,
+      "n_controls": 20,
+      "bytes": 284041,
+      "name": "lt_20261002T082246656_000268.json",
+      "sha256": "eac31e0ef1e722dd69853f53d014bba4765e9eaae7c5a1ee74bcf8c56cc33991",
+      "peak_matrix_mib": 1.73
+    },
+    {
+      "order_by_filesize": 247,
+      "n_lines": 2272,
+      "n_controls": 12,
+      "bytes": 217903,
+      "name": "lt_20261001T060003623_000242.json",
+      "sha256": "68e5c7052305c23d8574f5e6bd921d79e3937b9d78e273a7960cc4fa89fe65a7",
+      "peak_matrix_mib": 0.83
+    },
+    {
+      "order_by_filesize": 114,
+      "n_lines": 1253,
+      "n_controls": 8,
+      "bytes": 120914,
+      "name": "lt_20261006T063221470_000307.json",
+      "sha256": "2e7b1fa9d8873d868fc300427e371de3dee359a4a2a362d9a7c07a137793bb72",
+      "peak_matrix_mib": 0.31
+    },
+    {
+      "order_by_filesize": 598,
+      "n_lines": 10592,
+      "n_controls": 45,
+      "bytes": 1074074,
+      "name": "lt_20260827T053049016_000003.json",
+      "sha256": "8771e5d4072722d7d980cafaa3c09ffdd8eb7d67e6bfaf936ddcdeaa1b0072a1",
+      "peak_matrix_mib": 14.55
+    },
+    {
+      "order_by_filesize": 577,
+      "n_lines": 10329,
+      "n_controls": 40,
+      "bytes": 980446,
+      "name": "lt_20260826T111759791_000002.json",
+      "sha256": "93c3a1c9ded34291f89781c70e7cd46f313c8bdea9fe5ed324a3cdbc04ca931e",
+      "peak_matrix_mib": 12.61
+    },
+    {
+      "order_by_filesize": 491,
+      "n_lines": 5935,
+      "n_controls": 52,
+      "bytes": 617236,
+      "name": "lt_20260921T070836573_000167.json",
+      "sha256": "9338b4e8ae7cb2fb234df7ac692876b6e9486be4f52fcaff58855dc5bce5d1d0",
+      "peak_matrix_mib": 9.42
+    },
+    {
+      "order_by_filesize": 112,
+      "n_lines": 1252,
+      "n_controls": 7,
+      "bytes": 118332,
+      "name": "lt_20261006T071407583_000309.json",
+      "sha256": "879fae0c34cffb6bee382a92328c6bd607a38d1c25494bd993ee3221e0389808",
+      "peak_matrix_mib": 0.27
+    },
+    {
+      "order_by_filesize": 314,
+      "n_lines": 2607,
+      "n_controls": 25,
+      "bytes": 279197,
+      "name": "kb_20260828T031318647_000028.json",
+      "sha256": "c0527734b4a2ddbb8d79b03caf674738d3380e17de37c926248f3e12f207815a",
+      "peak_matrix_mib": 1.99
+    },
+    {
+      "order_by_filesize": 118,
+      "n_lines": 1294,
+      "n_controls": 8,
+      "bytes": 124751,
+      "name": "lt_20261005T050232694_000279.json",
+      "sha256": "fda8746889980e8390b6f071b3e4184d47a5707575a75089d1a18c75f89f3aa2",
+      "peak_matrix_mib": 0.32
+    },
+    {
+      "order_by_filesize": 516,
+      "n_lines": 6406,
+      "n_controls": 80,
+      "bytes": 702437,
+      "name": "kb_20260907T230801823_000111.json",
+      "sha256": "9383af43c8f75b9f0c4279b06522129f69b893581aead8ffeeeb81176c433feb",
+      "peak_matrix_mib": 15.64
+    },
+    {
+      "order_by_filesize": 110,
+      "n_lines": 936,
+      "n_controls": 20,
+      "bytes": 114880,
+      "name": "lt_20260908T103205199_000090.json",
+      "sha256": "88361a612f5d6c340e90a2109c7de82b1b7e52d4234b1973c9131b957bc402eb",
+      "peak_matrix_mib": 0.57
+    },
+    {
+      "order_by_filesize": 371,
+      "n_lines": 3564,
+      "n_controls": 21,
+      "bytes": 345225,
+      "name": "kb_20260827T184655310_000013.json",
+      "sha256": "8f10126a73cf684fa228b186637a3b252e2733112ad83a91465a4b51680d8a75",
+      "peak_matrix_mib": 2.28
+    },
+    {
+      "order_by_filesize": 193,
+      "n_lines": 1775,
+      "n_controls": 11,
+      "bytes": 172249,
+      "name": "lt_20261006T103706621_000318.json",
+      "sha256": "4d3211ae50893e338f5ddef5d89e015f317182ea25b54957f2ba91233ad6003e",
+      "peak_matrix_mib": 0.6
+    },
+    {
+      "order_by_filesize": 9,
+      "n_lines": 484,
+      "n_controls": 4,
+      "bytes": 47876,
+      "name": "lt_20260908T070846057_000080.json",
+      "sha256": "1acc98172052dec0a2a3e35b9bfab95536ed4d4bad63d121b71e000ff46c53cb",
+      "peak_matrix_mib": 0.06
+    },
+    {
+      "order_by_filesize": 554,
+      "n_lines": 8459,
+      "n_controls": 78,
+      "bytes": 881793,
+      "name": "kb_20260918T155304667_000149.json",
+      "sha256": "9ff2923b24a5cd443c90b13b36ba9eb9657d300a2f26936a1032e60769c0d1a5",
+      "peak_matrix_mib": 20.14
+    },
+    {
+      "order_by_filesize": 217,
+      "n_lines": 2240,
+      "n_controls": 6,
+      "bytes": 197710,
+      "name": "dj_20260925T145516108_000022.json",
+      "sha256": "58ec974b20d229d6d889f6461bb87286517254f5e1b58db9805b147474462cbb",
+      "peak_matrix_mib": 0.41
+    },
+    {
+      "order_by_filesize": 353,
+      "n_lines": 3401,
+      "n_controls": 16,
+      "bytes": 326011,
+      "name": "lt_20261006T064008227_000308.json",
+      "sha256": "710015dd47d568efd75d00170c1adb7ea1e2ae4059f065767bac5d0d4de1ae02",
+      "peak_matrix_mib": 1.66
+    },
+    {
+      "order_by_filesize": 203,
+      "n_lines": 1972,
+      "n_controls": 10,
+      "bytes": 188375,
+      "name": "lt_20261006T062006308_000306.json",
+      "sha256": "d6dd86ee5dc7040eef922e8913320fdabd730aaca852e94bba106d5c046300dd",
+      "peak_matrix_mib": 0.6
+    },
+    {
+      "order_by_filesize": 188,
+      "n_lines": 1657,
+      "n_controls": 15,
+      "bytes": 168748,
+      "name": "lt_20261002T090346658_000271.json",
+      "sha256": "48b95a3ed0a5d2c8b48e1dac8e8d22fa8f1a027a4c5cd3c0b19fe0cd88dab662",
+      "peak_matrix_mib": 0.76
+    },
+    {
+      "order_by_filesize": 499,
+      "n_lines": 6334,
+      "n_controls": 49,
+      "bytes": 650861,
+      "name": "lt_20260914T080111721_000127.json",
+      "sha256": "8c59ebd586c3ee888e3ecd904308e79aab4f24b1f448b364ed985736262de53c",
+      "peak_matrix_mib": 9.47
+    },
+    {
+      "order_by_filesize": 280,
+      "n_lines": 2592,
+      "n_controls": 15,
+      "bytes": 247745,
+      "name": "dj_20260904T150641132_000002.json",
+      "sha256": "1d91fcf96a7d981196b1484d220fbbfb50c9a9944512e869c0d0fffe88734c4a",
+      "peak_matrix_mib": 1.19
+    },
+    {
+      "order_by_filesize": 513,
+      "n_lines": 7509,
+      "n_controls": 22,
+      "bytes": 694769,
+      "name": "lt_20260828T053840163_000013.json",
+      "sha256": "d987042c6ca1352d2e1d51afe8e55bf437571daca71912fc7dd589aad8a5bdfb",
+      "peak_matrix_mib": 5.04
+    },
+    {
+      "order_by_filesize": 534,
+      "n_lines": 7205,
+      "n_controls": 60,
+      "bytes": 750011,
+      "name": "kb_20260828T155910844_000043.json",
+      "sha256": "a196c2eeeb1338b367cca5d29082be97f6f989905c528100fd927453ef46daee",
+      "peak_matrix_mib": 13.19
+    },
+    {
+      "order_by_filesize": 357,
+      "n_lines": 3293,
+      "n_controls": 27,
+      "bytes": 328987,
+      "name": "kb_20261001T160820058_000253.json",
+      "sha256": "c13178e9342b2e34add228c884f9409ca2d9e76091a74611e0e85f5d4874a672",
+      "peak_matrix_mib": 2.71
+    },
+    {
+      "order_by_filesize": 94,
+      "n_lines": 1099,
+      "n_controls": 7,
+      "bytes": 104187,
+      "name": "lt_20261007T074346560_000326.json",
+      "sha256": "4833fdb2c10fd6f36dfb9ddf514af77a9009cb82e1017a78193b8e03047f4d48",
+      "peak_matrix_mib": 0.23
+    },
+    {
+      "order_by_filesize": 466,
+      "n_lines": 5654,
+      "n_controls": 40,
+      "bytes": 563807,
+      "name": "kb_20260901T172433976_000055.json",
+      "sha256": "018f229c9150a0e730786cc37af7b6867324c345a0e9ec5a95693d955955f46a",
+      "peak_matrix_mib": 6.9
+    },
+    {
+      "order_by_filesize": 373,
+      "n_lines": 3331,
+      "n_controls": 37,
+      "bytes": 349716,
+      "name": "lt_20260926T053109402_000190.json",
+      "sha256": "385305b8e6d2c27fc573b30f132215920d958b413b2515237a7d0d8c393fe200",
+      "peak_matrix_mib": 3.76
+    },
+    {
+      "order_by_filesize": 444,
+      "n_lines": 5266,
+      "n_controls": 21,
+      "bytes": 493665,
+      "name": "lt_20261008T074735897_000349.json",
+      "sha256": "7213897ed30123c8ff9180456843ff170ef493e2a9ceaf7d1cdcad7902975d59",
+      "peak_matrix_mib": 3.37
+    },
+    {
+      "order_by_filesize": 561,
+      "n_lines": 7608,
+      "n_controls": 115,
+      "bytes": 915562,
+      "name": "lt_20260911T073815460_000119.json",
+      "sha256": "3ca8ad50dd7e52720912560d383e3f64c6be2065a6d5c66091a00f381d98b241",
+      "peak_matrix_mib": 26.7
+    },
+    {
+      "order_by_filesize": 238,
+      "n_lines": 2412,
+      "n_controls": 7,
+      "bytes": 213029,
+      "name": "kb_20260930T030044258_000245.json",
+      "sha256": "8b66906b45281881a3fe11254ee14bd23a1e097829a9c98807c74f114ac258af",
+      "peak_matrix_mib": 0.52
+    },
+    {
+      "order_by_filesize": 398,
+      "n_lines": 3990,
+      "n_controls": 28,
+      "bytes": 389947,
+      "name": "kb_20260924T024417547_000207.json",
+      "sha256": "95493b664cbe2227e32f3ce006d3d6c3e88093835dc97201ba38863f0a7ac458",
+      "peak_matrix_mib": 3.41
+    },
+    {
+      "order_by_filesize": 351,
+      "n_lines": 3208,
+      "n_controls": 16,
+      "bytes": 325143,
+      "name": "kb_20260921T222147501_000163.json",
+      "sha256": "dd17c13e46c405e27a6027fa6ad268a4e124e48691c2fd411129530a747bceff",
+      "peak_matrix_mib": 1.57
+    },
+    {
+      "order_by_filesize": 319,
+      "n_lines": 2887,
+      "n_controls": 24,
+      "bytes": 286672,
+      "name": "lt_20260919T064406622_000162.json",
+      "sha256": "1274dd1828e3973a6dc1e808052c1bcf45f9bf5a433d53ff7ca3da5feabf9b22",
+      "peak_matrix_mib": 2.11
+    },
+    {
+      "order_by_filesize": 285,
+      "n_lines": 2584,
+      "n_controls": 15,
+      "bytes": 250075,
+      "name": "lt_20260922T075302040_000171.json",
+      "sha256": "31fe09b9773332934525642f14e5db81d5fd64d052fe4e79c03600a7c1cf0c44",
+      "peak_matrix_mib": 1.18
+    },
+    {
+      "order_by_filesize": 211,
+      "n_lines": 2054,
+      "n_controls": 10,
+      "bytes": 194280,
+      "name": "lt_20261006T093548327_000316.json",
+      "sha256": "401b48a01259f7cd5fd1bcab58f1827703c79cfa13c567d5f076f9b2d722585d",
+      "peak_matrix_mib": 0.63
+    },
+    {
+      "order_by_filesize": 515,
+      "n_lines": 7107,
+      "n_controls": 43,
+      "bytes": 699178,
+      "name": "kb_20260922T045622238_000177.json",
+      "sha256": "41e40ec62a448ee62f063d250daef9f40f3b189ca55958324fc03e6224e874e4",
+      "peak_matrix_mib": 9.33
+    },
+    {
+      "order_by_filesize": 606,
+      "n_lines": 10881,
+      "n_controls": 71,
+      "bytes": 1152192,
+      "name": "kb_20260904T040638181_000088.json",
+      "sha256": "f0ac958d26f05ce18cfadf8e174f3797714429f59eeb3cd8f560c32b4eaed350",
+      "peak_matrix_mib": 23.58
+    },
+    {
+      "order_by_filesize": 298,
+      "n_lines": 2386,
+      "n_controls": 21,
+      "bytes": 258431,
+      "name": "kb_20260906T221215122_000097.json",
+      "sha256": "2db8447b4a31a40bc1913a2c8376e50225b8780854557a987d3df1385cfed74e",
+      "peak_matrix_mib": 1.53
+    },
+    {
+      "order_by_filesize": 383,
+      "n_lines": 3326,
+      "n_controls": 45,
+      "bytes": 363592,
+      "name": "dj_20260930T174922109_000052.json",
+      "sha256": "15194287ccdac368f4d3a3d0f1643890afb7c331755ad4b3957771eafb01d58d",
+      "peak_matrix_mib": 4.57
+    },
+    {
+      "order_by_filesize": 471,
+      "n_lines": 5512,
+      "n_controls": 43,
+      "bytes": 569655,
+      "name": "lt_20260928T105629325_000200.json",
+      "sha256": "b0494871790f10a18bf646ed3bad9d0e3f754c1568f6d0bb5a95bbd39435c732",
+      "peak_matrix_mib": 7.23
+    },
+    {
+      "order_by_filesize": 502,
+      "n_lines": 6926,
+      "n_controls": 30,
+      "bytes": 656960,
+      "name": "lt_20260828T104213286_000021.json",
+      "sha256": "cf8085617c99a6feee8d638d2e41d42964b710fcb59a8461403f8aa155650701",
+      "peak_matrix_mib": 6.34
+    },
+    {
+      "order_by_filesize": 368,
+      "n_lines": 3557,
+      "n_controls": 19,
+      "bytes": 339252,
+      "name": "kb_20261001T212433665_000256.json",
+      "sha256": "861508766bba9eadf4d26a63839ba52cb8afa7c227ffea506974c90a3a814640",
+      "peak_matrix_mib": 2.06
+    },
+    {
+      "order_by_filesize": 142,
+      "n_lines": 1499,
+      "n_controls": 7,
+      "bytes": 142192,
+      "name": "kb_20260923T193329703_000196.json",
+      "sha256": "2c06f528e34e6f234329420ad69137fe5c281e136432e8cdbc951e70a9aacea5",
+      "peak_matrix_mib": 0.32
+    }
+  ]
+}
